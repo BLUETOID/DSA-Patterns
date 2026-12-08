@@ -1,0 +1,198 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #161c24;
+  --bg-surface: #1f2833;
+  --bg-raised: #283442;
+  --bg-inset: #131920;
+  --border-crisp: #364659;
+  --border-bright: #495d75;
+
+  --accent-cyan: #4dd4d0;
+  --accent-rose: #ff6b8b;
+  --accent-peach: #ffb074;
+  --accent-mint: #7ce0a3;
+  --accent-cream: #f5efe6;
+  --text-muted: #9bb0c4;
+  --text-dim: #6f859c;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--accent-cream);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    color-scheme: dark;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-color: var(--bg-canvas);
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(77, 212, 208, 0.08) 1px, transparent 0);
+    background-size: 28px 28px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Tactile geometric cards & slight scale hover */
+.battle-card {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-crisp);
+  box-shadow: 4px 4px 0px #0d1218;
+  transition: transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1),
+              box-shadow 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.battle-card-interactive:hover {
+  transform: scale(1.02);
+  box-shadow: 6px 6px 0px #0d1218;
+}
+
+.battle-card-interactive:active {
+  transform: scale(0.995);
+}
+
+.battle-btn {
+  border: 2px solid var(--border-crisp);
+  box-shadow: 3px 3px 0px #0d1218;
+  transition: transform 140ms cubic-bezier(0.2, 0.8, 0.2, 1),
+              background-color 140ms ease,
+              color 140ms ease;
+}
+
+.battle-btn:hover:not(:disabled) {
+  transform: scale(1.03);
+}
+
+.battle-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.hover-scale {
+  transition: transform 140ms cubic-bezier(0.2, 0.8, 0.2, 1),
+              background-color 140ms ease,
+              color 140ms ease;
+}
+
+.hover-scale:hover:not(:disabled) {
+  transform: scale(1.04);
+}
+
+.hover-scale:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+/* Hide scrollbars on horizontal touch-scroll pill bars */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom PrismJS C++ Theme (Cyan / Rose / Peach / Mint) */
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #f5efe6;
+  background: none;
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  text-align: left;
+  white-space: pre;
+  word-spacing: normal;
+  word-break: normal;
+  tab-size: 4;
+}
+
+@media (min-width: 640px) {
+  code[class*="language-"],
+  pre[class*="language-"] {
+    font-size: 0.875rem;
+  }
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #7c93ab;
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #9bb0c4;
+}
+
+.token.keyword,
+.token.directive-hash,
+.token.directive {
+  color: #4dd4d0;
+  font-weight: 500;
+}
+
+.token.class-name,
+.token.builtin,
+.token.type {
+  color: #ffb074;
+}
+
+.token.function {
+  color: #ffd399;
+}
+
+.token.number,
+.token.boolean,
+.token.constant {
+  color: #ff6b8b;
+}
+
+.token.string,
+.token.char {
+  color: #7ce0a3;
+}
+
+.token.operator {
+  color: #ff8fa8;
+}
+
+.token.macro,
+.token.property {
+  color: #4dd4d0;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131920;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #364659;
+  border-radius: 999px;
+  border: 2px solid #131920;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4dd4d0;
+}

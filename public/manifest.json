@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "DSA Patterns — C++ Reference",
+  "version": "1.0.0",
+  "description": "34 visual DSA patterns in C++ with step-by-step diagrams, invariants, variants, and LeetCode practice.",
+  "icons": {
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Open DSA Patterns",
+    "default_icon": {
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "service_worker": "extension-bg.js"
+  }
+}

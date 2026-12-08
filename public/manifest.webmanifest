@@ -1,0 +1,25 @@
+{
+  "name": "DSA Patterns — C++ Reference",
+  "short_name": "DSA Patterns",
+  "description": "34 DSA patterns in C++ with step-by-step diagrams, invariants, variants, and LeetCode practice.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#161c24",
+  "theme_color": "#161c24",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
